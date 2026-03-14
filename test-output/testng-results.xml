@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-14T10:14:09 IST" name="Suite" finished-at="2026-03-14T10:14:23 IST" duration-ms="14133">
+    <groups>
+    </groups>
+    <test started-at="2026-03-14T10:14:09 IST" name="Test" finished-at="2026-03-14T10:14:23 IST" duration-ms="14133">
+      <class name="jenkins.LoginTest2">
+        <test-method signature="logintest()[pri:0, instance:jenkins.LoginTest2@158d2680]" started-at="2026-03-14T10:14:18 IST" name="logintest" finished-at="2026-03-14T10:14:23 IST" duration-ms="4853" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logintest -->
+      </class> <!-- jenkins.LoginTest2 -->
+      <class name="jenkins.LoginTest">
+        <test-method signature="logintest()[pri:0, instance:jenkins.LoginTest@36902638]" started-at="2026-03-14T10:14:09 IST" name="logintest" finished-at="2026-03-14T10:14:18 IST" duration-ms="9221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logintest -->
+      </class> <!-- jenkins.LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
